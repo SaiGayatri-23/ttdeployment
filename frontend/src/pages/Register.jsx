@@ -34,7 +34,7 @@ function Register() {
     setLoading(true);
     try {
   
-const res = await axios.post("http://localhost:8080/api/student/register", formData);
+const res = await axios.post("https://ttdeployment-ama5.onrender.com/api/student/register", formData);
       if (res.data === "Registration Successful!") {
         alert("Account created! Please log in.");
         navigate("/login");

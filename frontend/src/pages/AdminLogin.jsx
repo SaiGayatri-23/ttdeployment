@@ -16,7 +16,7 @@ function AdminLogin() {
     setLoading(true);
     try {
 
-const res = await axios.post("http://localhost:8080/api/admin/login", { email, password });
+const res = await axios.post("https://ttdeployment-ama5.onrender.com/api/admin/login", { email, password });
       if (res.data && res.data.email) {
         localStorage.setItem("admin", JSON.stringify(res.data));
         navigate("/admin-dashboard");

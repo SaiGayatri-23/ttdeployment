@@ -17,7 +17,7 @@ function Login() {
     try {
      
 
-const res = await axios.post("http://localhost:8080/api/student/login", { email, password });
+const res = await axios.post("https://ttdeployment-ama5.onrender.com/api/student/login", { email, password });
       if (res.data && res.data.email) {
         localStorage.setItem("user", JSON.stringify(res.data));
         navigate("/dashboard");

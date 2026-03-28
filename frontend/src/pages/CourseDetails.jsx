@@ -12,7 +12,7 @@ function CourseDetails() {
 
   useEffect(() => {
     axios
-      .get(`http://localhost:8080/api/course/${id}`)
+      .get(`https://ttdeployment-ama5.onrender.com/api/course/${id}`)
       .then((res) => {
         setCourse(res.data);
       })

@@ -23,7 +23,7 @@ function AdminRegister() {
     }
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:8080/api/admin/register", {
+      const res = await axios.post("https://ttdeployment-ama5.onrender.com/api/admin/register", {
         username: formData.username,
         email: formData.email,
         password: formData.password,

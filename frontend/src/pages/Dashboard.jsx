@@ -47,7 +47,7 @@ function Dashboard() {
     }
 
     axios
-      .get("http://localhost:8080/api/course/all")
+      .get("https://ttdeployment-ama5.onrender.com/api/course/all")
       .then((res) => {
         console.log("Courses loaded:", res.data.length);
         setCourses(res.data);

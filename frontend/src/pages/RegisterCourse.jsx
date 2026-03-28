@@ -35,7 +35,7 @@ function RegisterCourse() {
     }
     setLoading(true);
     try {
-      const res = await axios.post("http://localhost:8080/api/course/register", {
+      const res = await axios.post("https://ttdeployment-ama5.onrender.com/api/course/register", {
         studentName: data.studentName,
         phone: data.phone,
         fatherName: data.fatherName,

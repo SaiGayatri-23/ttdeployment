@@ -17,8 +17,8 @@ function MyCourses() {
     }
 
     Promise.all([
-      axios.get(`http://localhost:8080/api/course/mycourses/${user.email}`),
-      axios.get(`http://localhost:8080/api/course/all`),
+      axios.get(`https://ttdeployment-ama5.onrender.com/api/course/mycourses/${user.email}`),
+      axios.get(`https://ttdeployment-ama5.onrender.com/api/course/all`),
     ])
       .then(([regRes, courseRes]) => {
         const map = {};

@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "../App.css";
 
-const API = "http://localhost:8080/api/admin";
+const API = "https://ttdeployment-ama5.onrender.com/api/admin";
 
 // ── Modal moved OUTSIDE AdminDashboard so it never re-mounts on keystroke ──
 const Modal = ({ title, onSave, onClose, data, setData }) => {
